@@ -1,2 +1,4 @@
 classic burger
 garden salad
+tofu burger
+vegan wrap
